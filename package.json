@@ -1,0 +1,13 @@
+{
+  "name": "nnguyen-dev2805-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Minimal GitHub profile README generator with Primer Blue animated Header and clean link buttons",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "render": "node profile/render.mjs"
+  }
+}

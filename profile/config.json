@@ -1,0 +1,56 @@
+{
+  "username": "Nnguyen-dev2805",
+  "header": {
+    "pixelName": "NHAT NGUYEN",
+    "fullName": "Truong Nhat Nguyen",
+    "role": "AI/LLM Engineering",
+    "subtitle": "Ho Chi Minh, Vietnam",
+    "radius": 6
+  },
+  "palette": {
+    "name": "GitHub Primer Blue",
+    "dark": {
+      "cardBg": "#0d1117",
+      "border": "#30363d",
+      "text": "#e6edf3",
+      "sub": "#8b949e",
+      "accent": "#58a6ff",
+      "ramp": ["#161b22", "#0c2d6b", "#1158c7", "#2f81f7", "#58a6ff"],
+      "avatarShades": ["#161b22", "#081b3b", "#0b2f6c", "#104da8", "#1d6ce0", "#388bfd", "#6cb2ff", "#b3d7ff"]
+    },
+    "light": {
+      "cardBg": "#ffffff",
+      "border": "#d0d7de",
+      "text": "#1f2328",
+      "sub": "#656d76",
+      "accent": "#0969da",
+      "ramp": ["#eff2f5", "#b6e3ff", "#54aeff", "#0969da", "#0550ae"],
+      "avatarShades": ["#eff2f5", "#043269", "#064a96", "#0969da", "#2684ec", "#54aeff", "#8bc9ff", "#cde6ff"]
+    }
+  },
+  "animation": {
+    "header": true
+  },
+  "links": [
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/nhất-nguyên-trương-152b6135a/"
+    },
+    {
+      "id": "gmail",
+      "label": "Gmail",
+      "url": "mailto:tnhatnguyen.dev2805@gmail.com"
+    },
+    {
+      "id": "facebook",
+      "label": "Facebook",
+      "url": "https://www.facebook.com/NNguyen2805"
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "url": "https://www.youtube.com/@NNguyen2805"
+    }
+  ]
+}

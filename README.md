@@ -1,10 +1,5 @@
-# Truong Nhat Nguyen
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg"><img alt="Truong Nhat Nguyen — AI/LLM Engineering" src="profile/cards/header-dark.svg" width="100%"></picture>
 
-Hi, I'm Nguyen, an AI Engineering student.
-
-### Contact:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nhất-nguyên-trương-152b6135a/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:tnhatnguyen.dev2805@gmail.com)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/NNguyen2805)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@NNguyen2805)
+<p align="center">
+  <a href="https://www.linkedin.com/in/nhất-nguyên-trương-152b6135a/" title="LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-linkedin-light.svg"><img alt="LinkedIn" src="profile/cards/link-linkedin-dark.svg" width="22"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="mailto:tnhatnguyen.dev2805@gmail.com" title="Gmail"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-gmail-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-gmail-light.svg"><img alt="Gmail" src="profile/cards/link-gmail-dark.svg" width="22"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.facebook.com/NNguyen2805" title="Facebook"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-facebook-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-facebook-light.svg"><img alt="Facebook" src="profile/cards/link-facebook-dark.svg" width="22"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.youtube.com/@NNguyen2805" title="YouTube"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-youtube-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-youtube-light.svg"><img alt="YouTube" src="profile/cards/link-youtube-dark.svg" width="22"></picture></a>
+</p>
