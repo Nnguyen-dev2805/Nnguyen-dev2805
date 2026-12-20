@@ -97,22 +97,17 @@ function renderHeaderSvg(config, theme, animate, avatarData) {
     const ay = (height - avatarSize) / 2;
     const shades = theme.avatarShades;
 
-    rects.push(`<rect x="${(ax - 6).toFixed(1)}" y="${(ay - 6).toFixed(1)}" width="${(avatarSize + 12).toFixed(1)}" height="${(avatarSize + 12).toFixed(1)}" rx="${radius}" fill="${shades[0]}" stroke="${theme.border}"/>`);
-
     for (let r = 0; r < n; r++) {
       for (let c = 0; c < n; c++) {
         const lv = grid[r][c];
+        if (lv === 0) continue; // float portrait directly on GitHub README canvas
         const x = (ax + c * step).toFixed(1);
         const y = (ay + r * step).toFixed(1);
-        if (lv === 0) {
-          rects.push(`<rect x="${x}" y="${y}" width="${cell}" height="${cell}" rx="1" fill="${shades[0]}"/>`);
-        } else {
-          const fill = shades[Math.min(lv, shades.length - 1)];
-          const delay = ((r + c) * 0.028).toFixed(2);
-          const cls = animate ? ' class="a pop"' : '';
-          const style = animate ? ` style="animation-delay:${delay}s"` : '';
-          rects.push(`<rect x="${x}" y="${y}" width="${cell}" height="${cell}" rx="1" fill="${fill}"${cls}${style}/>`);
-        }
+        const fill = shades[Math.min(lv, shades.length - 1)];
+        const delay = ((r + c) * 0.028).toFixed(2);
+        const cls = animate ? ' class="a pop"' : '';
+        const style = animate ? ` style="animation-delay:${delay}s"` : '';
+        rects.push(`<rect x="${x}" y="${y}" width="${cell}" height="${cell}" rx="1" fill="${fill}"${cls}${style}/>`);
       }
     }
 
@@ -201,7 +196,6 @@ function renderHeaderSvg(config, theme, animate, avatarData) {
     return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-label="${esc(config.header.fullName)} — ${esc(config.header.role)}">
   ${animCss}
   ${defs.length ? `<defs>${defs.join('')}</defs>` : ''}
-  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="${radius}" fill="${theme.cardBg}" stroke="${theme.border}"/>
   ${rects.join('\n  ')}
   <text x="260" y="${roleY}" font-family="${esc(FONT_SANS)}" font-size="18" font-weight="600" fill="${theme.text}">${esc(config.header.role)}</text>${subtitleSvg}
 </svg>
