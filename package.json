@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Minimal GitHub profile README generator with Primer Blue animated Header and clean link buttons",
+  "description": "GitHub profile for Nhất Nguyên with the animated ichibo pass",
   "engines": {
     "node": ">=20"
   },

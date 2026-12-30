@@ -313,8 +313,30 @@ function buildPreviewHtml(config) {
 `;
 }
 
+async function renderIchibo(config) {
+  const dir = 'profile/ichibo';
+  const portfolio = esc(config.portfolio);
+  const links = [{label:'Portfolio', url:config.portfolio}, ...['linkedin','gmail','youtube','facebook'].map(id=>config.links.find(link=>link.id===id))];
+  const buttons = links.map(({label,url})=>{
+    const width = label === 'Portfolio' ? 116 : 40;
+    return `<a href="${esc(url)}" title="${label}"><img src="${dir}/icons/${label}.svg" width="${width}" height="40" alt="${label}"></a>`;
+  }).join('&nbsp; ');
+  const picture = [
+    '<picture>',
+    `<source media="(prefers-reduced-motion: reduce) and (max-width: 650px)" srcset="${dir}/compact-still.svg">`,
+    `<source media="(prefers-reduced-motion: reduce)" srcset="${dir}/banner-still.svg">`,
+    `<source media="(max-width: 650px)" srcset="${dir}/compact.svg">`,
+    `<img src="${dir}/banner.svg" width="100%" alt="Nhất Nguyên — AI / LLM Engineer in Ho Chi Minh City, Vietnam. Meet ichibo. Open portfolio.">`,
+    '</picture>'
+  ].join('');
+  const markup = `<a href="${portfolio}">${picture}</a>\n\n<p align="center">${buttons}</p>\n`;
+  await fs.writeFile(README_PATH, markup);
+  await fs.writeFile(PREVIEW_PATH, '<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width"><base href="../"><main style="max-width:960px;margin:auto">'+markup+'</main>');
+}
+
 async function main() {
   const config = JSON.parse(await fs.readFile(CONFIG_PATH, 'utf8'));
+  if (config.theme === 'ichibo') return renderIchibo(config);
 
   let avatarData = null;
   try {
